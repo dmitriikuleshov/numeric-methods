@@ -1,14 +1,14 @@
 [project]
-name = "lab1"
+name = "numeric-methods"
 version = "0.1.0"
-description = "Add your description here"
+description = "Лабораторные и курсовая работа по численным методам"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
-
-[project.scripts]
-lab1 = "lab1:main"
-
-[build-system]
-requires = ["uv_build>=0.12.19,<0.13.0"]
-build-backend = "uv_build"
+dependencies = [
+    "numpy>=2.2,<3",
+    "matplotlib>=3.10,<4",
+    "scipy>=1.15,<2",
+    "ipykernel>=6.29,<8",
+    "nbformat>=5.10,<6",
+    "nbclient>=0.10,<1",
+]

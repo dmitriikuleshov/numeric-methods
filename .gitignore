@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+/kp/AGENTS.md
+/kp/instruction.md
+/kp/.codex/
+/kp/tmp/
+
+/kp/**/.ipynb_checkpoints/
