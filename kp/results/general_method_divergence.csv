@@ -1,0 +1,3 @@
+integral,Q,adaptive_calls,subdivisions,status
+divergence_1,77.63248422359612,111,1439,max_steps
+divergence_2,12.476649250144145,155,1675,roundoff
