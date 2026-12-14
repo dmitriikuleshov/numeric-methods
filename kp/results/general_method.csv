@@ -1,0 +1,8 @@
+integral,Q,error,eta,status
+I1,0.9999997616,2.384e-07,3.111e-07,estimated
+I2,1.5707958501,4.767e-07,4.841e-07,estimated
+I4,1.9999995279,4.721e-07,5.408e-07,estimated
+I5,0.9999997360,2.640e-07,2.988e-07,estimated
+I6,3.1415921861,4.674e-07,5.972e-07,estimated
+I7,2.8284267225,4.023e-07,4.736e-07,estimated
+exp·sin,0.4999998762,1.238e-07,1.395e-07,estimated

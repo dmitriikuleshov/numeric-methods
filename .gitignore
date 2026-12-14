@@ -16,3 +16,4 @@ wheels/
 /kp/tmp/
 
 /kp/**/.ipynb_checkpoints/
+/kp/theory.md
